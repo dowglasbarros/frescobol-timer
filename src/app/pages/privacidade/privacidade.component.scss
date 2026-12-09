@@ -1,35 +1,89 @@
 :host {
   display: block;
+  min-height: 100dvh;
+  background: #0b0d0c;
+  color: #d0d9d4;
+  font-family: 'Avenir Next', 'Helvetica Neue', sans-serif;
 }
 
 .legal-page {
+  box-sizing: border-box;
+  min-height: 100dvh;
   max-width: 800px;
-  margin: 0 auto;
-  padding: 2rem 1.25rem 4rem;
-  line-height: 1.7;
-  color: #1e293b;
+  margin-inline: auto;
+  padding: 3rem 1.5rem 4rem;
+  line-height: 1.75;
 }
 
 .back-link {
   display: inline-block;
-  margin-bottom: 1.5rem;
-  color: #0284c7;
-  text-decoration: none;
+  margin-bottom: 2rem;
+  color: #00ff88;
   font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    color: #8dffc5;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  &:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid #00ff88;
+    outline-offset: 4px;
+  }
 }
 
 h1 {
-  font-size: 1.75rem;
-  margin-bottom: 1rem;
-  color: #0f172a;
+  margin: 0 0 1.25rem;
+  padding-left: 1rem;
+  border-left: 4px solid #00ff88;
+  color: #f4f8f6;
+  font-size: 1.9rem;
+  line-height: 1.25;
 }
 
 h2 {
-  font-size: 1.25rem;
-  margin: 1.5rem 0 0.5rem;
-  color: #0f172a;
+  margin: 2rem 0 0.65rem;
+  color: #00ff88;
+  font-size: 1.2rem;
+  line-height: 1.35;
 }
 
 p {
-  margin-bottom: 0.9rem;
+  margin: 0 0 1rem;
+}
+
+p strong {
+  color: #f4f8f6;
+}
+
+a:not(.back-link) {
+  color: #8dffc5;
+  text-underline-offset: 0.2em;
+
+  &:hover {
+    color: #00ff88;
+  }
+
+  &:focus-visible {
+    border-radius: 2px;
+    outline: 2px solid #00ff88;
+    outline-offset: 3px;
+  }
+}
+
+@media (max-width: 600px) {
+  .legal-page {
+    padding: 2.25rem 1.25rem 3rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
 }

@@ -1,11 +1,22 @@
-<main class="home-container">
+<main class="home-container" [class.scroll-enabled]="scrollEnabled()">
   <!-- 1. CONTADOR DE PONTOS NO TOPO (USO RÁPIDO PWA) -->
   <section class="app-stage" aria-label="Contador de pontos e velocidade de frescobol">
     <app-frescobol-timer />
   </section>
 
+  <button
+    class="scroll-toggle"
+    type="button"
+    (click)="toggleScroll()"
+    [attr.aria-expanded]="scrollEnabled()"
+    aria-controls="home-editorial"
+  >
+    <span aria-hidden="true">{{ scrollEnabled() ? '↑' : '↓' }}</span>
+    {{ scrollEnabled() ? 'Voltar ao contador' : 'Ler regras e dicas' }}
+  </button>
+
   <!-- 2. CONTEÚDO EDITORIAL PARA SEO E APROVAÇÃO DO ADSENSE -->
-  <article class="editorial-content">
+  <article id="home-editorial" class="editorial-content" [inert]="!scrollEnabled()">
     <header class="editorial-header">
       <h1>Guia Completo de Frescobol: Regras Oficiais, Pontuação e Equipamentos</h1>
       <p class="lead">
@@ -104,7 +115,7 @@
   </article>
 
   <!-- 3. RODAPÉ OBRIGATÓRIO PARA VERIFICAÇÃO DO ADSENSE -->
-  <footer class="legal-footer">
+  <footer class="legal-footer" [inert]="!scrollEnabled()">
     <nav aria-label="Links institucionais e políticas">
       <a routerLink="/privacidade">Política de Privacidade</a>
       <span class="separator" aria-hidden="true">•</span>
