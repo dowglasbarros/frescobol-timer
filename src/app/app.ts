@@ -1,10 +1,10 @@
 import { Component, inject } from '@angular/core';
 import { SwUpdate } from '@angular/service-worker';
-import { FrescobolTimer } from './frescobol-timer/frescobol-timer';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [FrescobolTimer],
+  imports: [RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

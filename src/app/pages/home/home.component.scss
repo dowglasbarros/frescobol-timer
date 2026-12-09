@@ -1,0 +1,107 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.app-stage {
+  width: 100%;
+  // Mantém o contador em destaque logo na primeira dobra da tela
+  min-height: 92dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-content {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 3rem;
+  line-height: 1.7;
+
+  .editorial-header {
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 1.5rem;
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      color: #475569;
+    }
+  }
+
+  .info-block {
+    margin-bottom: 2rem;
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+      color: #334155;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      color: #334155;
+
+      li strong {
+        color: #0f172a;
+      }
+    }
+  }
+}
+
+.legal-footer {
+  margin-top: auto;
+  padding: 1.75rem 1rem;
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  font-size: 0.9rem;
+
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 500;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    .separator {
+      color: #64748b;
+    }
+  }
+
+  .copyright {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin: 0;
+  }
+}

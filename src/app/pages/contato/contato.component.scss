@@ -1,0 +1,37 @@
+:host {
+  display: block;
+}
+
+.legal-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  line-height: 1.7;
+  color: #1e293b;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #0284c7;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #0f172a;
+}
+
+.contact-card {
+  background: #f1f5f9;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1.25rem;
+  border: 1px solid #cbd5e1;
+}
+
+p {
+  margin-bottom: 0.9rem;
+}
