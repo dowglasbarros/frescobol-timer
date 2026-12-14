@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796785614431,
+  "timestamp": 1797269647972,
   "index": "/frescobol-timer/index.html",
   "assetGroups": [
     {
@@ -11,14 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/frescobol-timer/chunk-JB4UAS4G.js",
+        "/frescobol-timer/chunk-F66TRSGG.js",
         "/frescobol-timer/chunk-S5BB36EH.js",
-        "/frescobol-timer/chunk-UFX7QFT3.js",
+        "/frescobol-timer/chunk-THWSIMUT.js",
         "/frescobol-timer/chunk-X5IWVIXB.js",
-        "/frescobol-timer/chunk-YODESDG2.js",
+        "/frescobol-timer/chunk-Z27RC3N6.js",
         "/frescobol-timer/favicon.ico",
         "/frescobol-timer/index.html",
-        "/frescobol-timer/main-APJM5B5Y.js",
+        "/frescobol-timer/main-OWA7BDTC.js",
         "/frescobol-timer/manifest.webmanifest",
         "/frescobol-timer/styles-OOQAQBO7.css"
       ],
@@ -54,14 +54,14 @@
     "/frescobol-timer/assets/audio/som_acima_100kmh.wav": "edfcc85b7bfa61e568479c5c049512fd4487bf76",
     "/frescobol-timer/assets/audio/som_fim_descanso.wav": "7985423c160147f3b33cce84f34b64123e15824d",
     "/frescobol-timer/assets/audio/som_sub_50kmh.wav": "e24d09bdeb2fd4a7216469b9cb50225ecd5662a0",
-    "/frescobol-timer/chunk-JB4UAS4G.js": "c1caafc31abcb830cd1548c224bec5cd6ba47447",
+    "/frescobol-timer/chunk-F66TRSGG.js": "3457d2bb74c327bce341704decd80d669008b6fe",
     "/frescobol-timer/chunk-S5BB36EH.js": "46d1f9699b40f4ade64286f335a81b7f491731c3",
-    "/frescobol-timer/chunk-UFX7QFT3.js": "eb21f57454d42f93e78e715589387cb578a73fad",
+    "/frescobol-timer/chunk-THWSIMUT.js": "f3652d8ebc7fec6f566642bdf0d3e8bb2e601ff0",
     "/frescobol-timer/chunk-X5IWVIXB.js": "1debe3e003b2f0f33e7c2f4bc5a3d664eb46523c",
-    "/frescobol-timer/chunk-YODESDG2.js": "42333a8d853d066a8732f0e704a51ad87cbd19ba",
+    "/frescobol-timer/chunk-Z27RC3N6.js": "f8eb3751fffe080fcc666d2703357824b7ad66d3",
     "/frescobol-timer/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
-    "/frescobol-timer/index.html": "d567fc3a88a42bdf1c5ab22741e00e6a51caed8f",
-    "/frescobol-timer/main-APJM5B5Y.js": "1f63f3c4c17e9c5b796c38d376dad2b62119a0fe",
+    "/frescobol-timer/index.html": "aa9ad6d0f88677c66d50991f868756ef0c945392",
+    "/frescobol-timer/main-OWA7BDTC.js": "69927e383bf361fb43a1338b0bd00658e434258b",
     "/frescobol-timer/manifest.webmanifest": "9765e91f5ee28da99a218b726bfacb927b19a32c",
     "/frescobol-timer/styles-OOQAQBO7.css": "0d1c013ce4553d300987c4b84776520df3014c3b"
   },
